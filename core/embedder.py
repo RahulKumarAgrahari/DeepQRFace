@@ -33,13 +33,25 @@ class ArcFaceEmbedder:
 
     def __init__(self):
         logger.info("Loading ArcFace recognition model (iResNet-50)...")
-        # Load full pipeline — detection + recognition
-        self._app = FaceAnalysis(
-            name=face_cfg.model_pack,
-            allowed_modules=["detection", "recognition"],
-            providers=["CPUExecutionProvider"],
-        )
-        self._app.prepare(ctx_id=0, det_size=face_cfg.det_size)
+
+        # Auto-detect GPU — InsightFace uses ctx_id: 0=GPU, -1=CPU
+        try:
+            import torch
+            if torch.cuda.is_available():
+                gpu_name = torch.cuda.get_device_name(0)
+                logger.info(f"GPU detected: {gpu_name} — using CUDAExecutionProvider")
+                ctx_id = 0   # 0 = first GPU
+            else:
+                logger.info("No GPU detected — using CPU")
+                ctx_id = -1
+        except ImportError:
+            logger.warning("torch not available for GPU check — using CPU")
+            ctx_id = -1
+
+        # Use default InsightFace model path (~/.insightface/models)
+        # Models must be pre-downloaded there (see README)
+        self._app = FaceAnalysis(name=face_cfg.model_pack)
+        self._app.prepare(ctx_id=ctx_id, det_size=face_cfg.det_size)
         logger.info("ArcFaceEmbedder ready.")
 
     # ── Primary API ───────────────────────────────────────────────────────────
@@ -57,7 +69,8 @@ class ArcFaceEmbedder:
 
         # Direct model inference (bypass detection)
         rec_model = self._get_rec_model()
-        embedding = rec_model.get_feat(rgb[np.newaxis])   # (1, 512)
+        # get_feat expects plain (H, W, 3) uint8 — no batching, no transpose
+        embedding = rec_model.get_feat(rgb)   # (1, 512)
         embedding = embedding[0].astype(np.float32)
 
         return self._l2_normalize(embedding)

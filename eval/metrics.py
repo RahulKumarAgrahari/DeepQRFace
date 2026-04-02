@@ -316,7 +316,7 @@ def plot_roc(result: BiometricEvalResult, save_path: Optional[Path] = None):
 
     plt.tight_layout()
     if save_path:
-        plt.savefig(save_path, dpi=150)
+        plt.savefig(save_path, dpi=300, bbox_inches="tight")
         logger.info(f"ROC curve saved → {save_path}")
     return fig
 
@@ -346,7 +346,7 @@ def plot_score_distribution(
 
     plt.tight_layout()
     if save_path:
-        plt.savefig(save_path, dpi=150)
+        plt.savefig(save_path, dpi=300, bbox_inches="tight")
         logger.info(f"Score distribution saved → {save_path}")
     return fig
 
@@ -367,7 +367,7 @@ def plot_timing_breakdown(bench: PerformanceBenchmark, save_path: Optional[Path]
 
     plt.tight_layout()
     if save_path:
-        plt.savefig(save_path, dpi=150)
+        plt.savefig(save_path, dpi=300, bbox_inches="tight")
         logger.info(f"Timing plot saved → {save_path}")
     return fig
 

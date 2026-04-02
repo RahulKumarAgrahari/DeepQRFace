@@ -399,5 +399,5 @@ class LFWEvaluator:
             save_path=output_dir / "lfw_score_distribution.png",
         )
         save_results_csv(report.scores, report.labels, output_dir / "lfw_scores.csv")
-        (output_dir / "lfw_report.txt").write_text(report.summary())
+        (output_dir / "lfw_report.txt").write_text(report.summary(), encoding="utf-8")
         logger.info(f"Results saved → {output_dir}/")

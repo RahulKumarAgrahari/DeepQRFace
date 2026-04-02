@@ -1,0 +1,11 @@
+RUN CONFIGURATION
+========================================
+Timestamp    : 2026-03-22 18:31:03
+FHE          : ON
+Pairs        : ALL 6000
+Quick test   : False
+10-fold CV   : True
+FHE precision sample : 200
+LFW root     : D:\Rahul\DeepQRFace\lfw-deepfunneled
+Pairs file   : D:\Rahul\DeepQRFace\pairs.csv
+Output dir   : D:\Rahul\DeepQRFace\results\lfw\2026-03-22_18-20_FHE-ON_6000pairs_10foldCV

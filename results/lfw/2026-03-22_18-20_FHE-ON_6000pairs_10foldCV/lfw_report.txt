@@ -1,0 +1,476 @@
+
+============================================================
+  LFW DEEP FUNNELED — FULL EVALUATION REPORT
+============================================================
+  Pairs evaluated : 6000
+  Pairs skipped   : 0
+  Total time      : 335.2s
+  Mean per pair   : 55.9ms
+
+──────────────────────────────────────────────────
+  BIOMETRIC EVALUATION SUMMARY
+──────────────────────────────────────────────────
+  Genuine pairs:   3000
+  Impostor pairs:  3000
+  AUC-ROC:         0.8984
+  EER:             17.63%  (threshold=0.3795)
+  Avg Precision:   0.9150
+  TAR @ FAR:
+    FAR=0.0001  →  TAR=22.03%
+    FAR=0.0010  →  TAR=27.77%
+    FAR=0.0100  →  TAR=44.83%
+    FAR=0.1000  →  TAR=75.13%
+──────────────────────────────────────────────────
+
+──────────────────────────────────────────────────
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  FHE PRECISION EVALUATION
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+  Pairs tested:   200
+  Tolerance:      1.00e-03
+  Mean Δ:         1.76e-06
+  Max  Δ:         2.25e-06
+  Std  Δ:         1.23e-07
+  Pass rate:      100.0%
+─
+============================================================

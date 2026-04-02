@@ -22,7 +22,7 @@ KEYS_DIR.mkdir(exist_ok=True)
 @dataclass
 class FaceConfig:
     # InsightFace model pack  ('buffalo_l' = iResNet-50 ArcFace, best accuracy)
-    model_pack: str         = "buffalo_l"
+    model_pack: str         = "buffalo_sc"
     embedding_dim: int      = 512
     det_size: tuple         = (640, 640)       # detection input resolution
     det_thresh: float       = 0.5              # face detection confidence

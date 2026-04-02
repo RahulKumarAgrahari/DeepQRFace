@@ -1,0 +1,38 @@
+# ── Python portable install ───────────────────────────────────────────────────
+python311/
+ 
+# ── Virtual environment ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ 
+# ── LFW Dataset (too large for Git, download separately) ─────────────────────
+lfw-deepfunneled/
+ 
+# ── InsightFace model cache ───────────────────────────────────────────────────
+insightface_models/
+ 
+# ── Generated outputs (results, keys, logs, DB) ──────────────────────────────
+results/
+keys/
+logs/
+*.db
+*.log
+ 
+# ── Python cache ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+ 
+# ── OS junk ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+ 
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
